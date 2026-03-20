@@ -1,0 +1,18 @@
+# Keys and credentials
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Results and generated files
+tpcb_results/
+tpcb_charts/
+tpcb_report.html
+charts/
+*.json
+
+# OS
+.DS_Store
